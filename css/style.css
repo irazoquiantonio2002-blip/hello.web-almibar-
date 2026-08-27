@@ -703,6 +703,24 @@ ul {
   box-shadow: 0 0 0 5px rgba(121, 189, 69, .12);
 }
 
+.flavor-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.flavor-tag {
+  display: inline-flex;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
 .services-cta {
   display: flex;
   align-items: center;
