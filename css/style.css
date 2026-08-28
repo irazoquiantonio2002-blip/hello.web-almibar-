@@ -852,6 +852,68 @@ ul {
   color: var(--muted);
 }
 
+.contact-form-intro {
+  margin: 14px 0 0;
+  color: var(--muted);
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+  margin: 22px 0 18px;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.form-field label {
+  font-size: .9rem;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.form-field label span {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--berry);
+  box-shadow: 0 0 0 3px rgba(179, 31, 90, .14);
+}
+
+.contact-form .btn,
+.contact-card-link {
+  width: 100%;
+}
+
+.contact-form-note {
+  margin: 0;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
 .site-footer {
   color: rgba(255, 255, 255, .76);
   background: var(--ink);

@@ -181,4 +181,32 @@
     window.addEventListener("resize", resize, { passive: true });
     window.addEventListener("beforeunload", () => window.cancelAnimationFrame(animationId));
   }
+
+  const WHATSAPP_NUMBER = "523339550051";
+  const contactForm = document.getElementById("contact-form");
+
+  if (contactForm) {
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+
+      const data = new FormData(contactForm);
+      const field = (key) => (data.get(key) || "").toString().trim();
+
+      const message = [
+        "Hola Almibar, quiero solicitar una cotizacion.",
+        `Nombre: ${field("nombre")}`,
+        `Telefono: ${field("telefono")}`,
+        field("negocio") ? `Negocio: ${field("negocio")}` : "",
+        `Necesito: ${field("mensaje")}`
+      ].filter(Boolean).join("\n");
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener");
+    });
+  }
 })();
